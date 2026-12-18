@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 384" font-family="sans-serif">
+<rect width="760" height="384" fill="#0b0f17"/>
+<text x="28" y="42" fill="#f1f5f9" font-size="22" font-weight="bold">ARA 1835 — per-stop score</text>
+<text x="28" y="85" fill="#cbd5e1" font-size="14">Hotel breakfast and lobby</text>
+<rect x="300" y="70" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="70" width="360" height="18" rx="9" fill="#cbd5e1"/>
+<text x="672" y="85" fill="#f1f5f9" font-size="15" font-weight="bold">100</text>
+<text x="28" y="129" fill="#cbd5e1" font-size="14">Garden museum</text>
+<rect x="300" y="114" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="114" width="327" height="18" rx="9" fill="#cbd5e1"/>
+<text x="672" y="129" fill="#f1f5f9" font-size="15" font-weight="bold">91</text>
+<text x="28" y="173" fill="#cbd5e1" font-size="14">Old town viewpoint</text>
+<rect x="300" y="158" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="158" width="133" height="18" rx="9" fill="#cbd5e1"/>
+<text x="672" y="173" fill="#f1f5f9" font-size="15" font-weight="bold">37</text>
+<text x="28" y="217" fill="#cbd5e1" font-size="14">Lunch at the quiet café</text>
+<rect x="300" y="202" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="202" width="360" height="18" rx="9" fill="#cbd5e1"/>
+<text x="672" y="217" fill="#f1f5f9" font-size="15" font-weight="bold">100</text>
+<text x="28" y="261" fill="#cbd5e1" font-size="14">River promenade</text>
+<rect x="300" y="246" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="246" width="320" height="18" rx="9" fill="#cbd5e1"/>
+<text x="672" y="261" fill="#f1f5f9" font-size="15" font-weight="bold">89</text>
+<text x="28" y="305" fill="#cbd5e1" font-size="14">Hotel lounge rest</text>
+<rect x="300" y="290" width="360" height="18" rx="9" fill="#ffffff22"/>
+<rect x="300" y="290" width="360" height="18" rx="9" fill="#cbd5e1"/>
+<text x="672" y="305" fill="#f1f5f9" font-size="15" font-weight="bold">100</text>
+</svg>
