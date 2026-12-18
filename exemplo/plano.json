@@ -1,0 +1,59 @@
+{
+  "start": "09:30",
+  "restEveryMin": 90,
+  "maxStairs": 10,
+  "items": [
+    {
+      "name": "Hotel breakfast and lobby",
+      "travelMin": 5,
+      "stayMin": 40,
+      "stairs": 0,
+      "seating": true,
+      "shade": true
+    },
+    {
+      "name": "Garden museum",
+      "travelMin": 15,
+      "stayMin": 60,
+      "stairs": 6,
+      "seating": true,
+      "shade": true
+    },
+    {
+      "name": "Old town viewpoint",
+      "travelMin": 20,
+      "stayMin": 25,
+      "stairs": 34,
+      "seating": false,
+      "shade": false
+    },
+    {
+      "name": "Lunch at the quiet café",
+      "travelMin": 12,
+      "stayMin": 70,
+      "stairs": 0,
+      "seating": true,
+      "shade": true
+    },
+    {
+      "name": "River promenade",
+      "travelMin": 10,
+      "stayMin": 45,
+      "stairs": 2,
+      "seating": true,
+      "shade": false
+    },
+    {
+      "name": "Hotel lounge rest",
+      "travelMin": 14,
+      "stayMin": 60,
+      "stairs": 0,
+      "seating": true,
+      "shade": true
+    }
+  ],
+  "meds": [
+    "13:00",
+    "19:00"
+  ]
+}
